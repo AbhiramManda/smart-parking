@@ -1,0 +1,110 @@
+
+body {
+    background: #f5f7fb;
+    font-family: Arial, sans-serif;
+    color: #212529;
+}
+
+/* ---------------- CARDS ---------------- */
+.card {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    padding: 15px;
+}
+
+/* ---------------- INPUTS ---------------- */
+input, select {
+    border-radius: 8px !important;
+    border: 1px solid #ced4da !important;
+    padding: 10px;
+    transition: 0.2s ease;
+}
+
+input:focus, select:focus {
+    border-color: #4f46e5 !important;
+    box-shadow: 0 0 0 0.2rem rgba(79,70,229,0.15);
+    outline: none;
+}
+
+/* ---------------- BUTTON BASE ---------------- */
+button {
+    border-radius: 8px !important;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+button:hover {
+    transform: translateY(-1px);
+}
+
+/* ---------------- CUSTOM BUTTON COLORS ---------------- */
+
+/* REGISTER (Primary Action - Purple/Blue like modern SaaS) */
+.btn-primary {
+    background: #4f46e5 !important;
+    border: none !important;
+}
+
+.btn-primary:hover {
+    background: #4338ca !important;
+}
+
+/* LOAD SPOTS (Info - Cyan) */
+.btn-info {
+    background: #06b6d4 !important;
+    border: none !important;
+    color: white !important;
+}
+
+.btn-info:hover {
+    background: #0891b2 !important;
+}
+
+/* RESERVE / SUCCESS ACTIONS (Green) */
+.btn-success {
+    background: #22c55e !important;
+    border: none !important;
+}
+
+.btn-success:hover {
+    background: #16a34a !important;
+}
+
+/* EXIT (Danger - Red) */
+.btn-danger {
+    background: #ef4444 !important;
+    border: none !important;
+}
+
+.btn-danger:hover {
+    background: #dc2626 !important;
+}
+
+/* OUTLINE BUTTON (Logout in navbar) */
+.btn-outline-danger {
+    border: 1px solid #ef4444 !important;
+    color: #ef4444 !important;
+    background: transparent !important;
+}
+
+.btn-outline-danger:hover {
+    background: #ef4444 !important;
+    color: white !important;
+}
+
+/* ---------------- OUTPUT BOX ---------------- */
+pre {
+    background: #0f172a;
+    color: #00ff9d;
+    padding: 12px;
+    border-radius: 10px;
+    font-size: 13px;
+    min-height: 120px;
+}
+
+/* ---------------- HEADINGS ---------------- */
+h2, h5 {
+    font-weight: 600;
+}
